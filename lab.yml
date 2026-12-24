@@ -2,7 +2,7 @@ version: 1
 name: coditas-clap
 runtime: node22
 build:
-  install: npm install --no-audit --no-fund
+  install: npm ci
 services:
   web:
     start: node server.js
