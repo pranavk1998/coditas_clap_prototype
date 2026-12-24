@@ -23,3 +23,9 @@ Data is saved in your browser. Use **Reset demo data** to start over.
 
 - `index.html`: the prototype (one file, product photos built in)
 - `Coditas Clap Pre-order Pitch.docx`: the pitch document
+
+## Deploy on Coditas Lab
+
+`lab.yml` and `server.js` serve the prototype on [Coditas Lab](https://lab.coditas.net/#/help). Run it locally the same way with `npm start`, then open http://localhost:3000.
+
+The deployed address is public and the prototype has no sign-in. Data stays in each visitor's browser, so people do not see each other's orders.
